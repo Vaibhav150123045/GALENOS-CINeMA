@@ -1,0 +1,20 @@
+node_modules/
+*/dist
+*/.tmp
+*/bower_components
+*/test/bower_components
+.Rproj.user
+*.swp
+DISCLAIMER.txt
+<<<<<<< HEAD
+*.swo
+=======
+*.swp
+>>>>>>> master
+notes/
+monitor/
+papers/
+docker/cinema-web/
+webapp/config.json
+package-lock.json
+**/*.js_bc
